@@ -385,7 +385,7 @@ export function ExperienceShell() {
             transition={{ duration: 0.8, ease: EASE }}
           >
             DepthPuzzle
-            <br />Visual Game
+            <br />VisualGame
             <span className="accentLine">for clear reasoning</span>
           </motion.h1>
           <motion.p

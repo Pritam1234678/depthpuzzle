@@ -70,6 +70,10 @@ export const metadata: Metadata = {
   verification: {
     google: "mDjgh63GOA2-qtXJl6QbSjpxsk3Cb2t56nminvXxGLE"
   },
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg"
+  },
   alternates: {
     canonical: "https://www.depthpuzzle.online"
   }

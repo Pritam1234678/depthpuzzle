@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8EBD4" />
+      <stop offset="1" stop-color="#E6D3B4" />
+    </linearGradient>
+    <linearGradient id="tileHi" x1="20" y1="20" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D8764C" />
+      <stop offset="1" stop-color="#A54625" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#bg)" />
+  <rect x="4.5" y="4.5" width="55" height="55" rx="12.5" fill="none" stroke="#C4AE8D" />
+
+  <g transform="translate(14 14)">
+    <rect x="0" y="0" width="36" height="36" rx="8" fill="#F3E3C9" stroke="#BDA27B" />
+    <g fill="#FDF7EA" stroke="#CDB18A">
+      <rect x="2.8" y="2.8" width="9.2" height="9.2" rx="2.2" />
+      <rect x="13.4" y="2.8" width="9.2" height="9.2" rx="2.2" />
+      <rect x="24" y="2.8" width="9.2" height="9.2" rx="2.2" />
+      <rect x="2.8" y="13.4" width="9.2" height="9.2" rx="2.2" />
+      <rect x="24" y="13.4" width="9.2" height="9.2" rx="2.2" />
+      <rect x="2.8" y="24" width="9.2" height="9.2" rx="2.2" />
+      <rect x="13.4" y="24" width="9.2" height="9.2" rx="2.2" />
+    </g>
+    <rect x="24" y="24" width="9.2" height="9.2" rx="2.2" fill="url(#tileHi)" stroke="#8E3A20" />
+  </g>
+</svg>
