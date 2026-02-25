@@ -384,8 +384,8 @@ export function ExperienceShell() {
             }}
             transition={{ duration: 0.8, ease: EASE }}
           >
-            8 Puzzle
-            <br />Visual Lab
+            DepthPuzzle
+            <br />Visual Game
             <span className="accentLine">for clear reasoning</span>
           </motion.h1>
           <motion.p
