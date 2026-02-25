@@ -80,7 +80,7 @@ export default function GuidePage() {
 
           <h2>AI Analysis</h2>
           <p style={{ marginBottom: 0 }}>
-            After running an algorithm, click the "Generate Analysis" button to get a detailed breakdown of the solution. Powered by Groq's LLM, this feature explains why the algorithm chose the specific path, identifies key moves, and provides efficiency metrics.
+            After running an algorithm, click the &quot;Generate Analysis&quot; button to get a detailed breakdown of the solution. Powered by Groq&apos;s LLM, this feature explains why the algorithm chose the specific path, identifies key moves, and provides efficiency metrics.
           </p>
         </article>
       </motion.section>

@@ -38,7 +38,7 @@ export default function SupportPage() {
           transition={{ duration: 1, ease: EASE, delay: 0.4 }}
           style={{ marginBottom: '1rem' }}
         >
-          We're here to help
+          We&apos;re here to help
         </motion.p>
         <h1 className="pageTitle">Support</h1>
         
